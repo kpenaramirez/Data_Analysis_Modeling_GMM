@@ -12,7 +12,7 @@ Analysts working with complex or high-volume datasets often need reproducible, s
 
 Install Python dependencies:
 
-`ash
+`bash
 python -m pip install -r requirements.txt
 
 ## Usage
@@ -36,4 +36,4 @@ The repository includes several standalone analysis scripts and notebooks:
 Each script can be run independently. Outputs typically include processed arrays, diagnostic plots, or model summaries depending on the workflow.
 
 ## License
-MIT — feel free to adapt these tools for your own projects.
+MIT â€” feel free to adapt these tools for your own projects.
