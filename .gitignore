@@ -1,0 +1,11 @@
+﻿# Binary/compressed artefacts
+*.pk
+*.gz
+*.pdf
+
+# Python cache / virtual‑env artefacts
+__pycache__/
+*.pyc
+*.pyo
+env/
+venv/
